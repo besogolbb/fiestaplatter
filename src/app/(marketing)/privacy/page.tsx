@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero } from "@/components/shared/page-hero";
 import { Section } from "@/components/shared/section";
 import { LegalContent } from "@/components/shared/legal-content";
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-const updated = "July 1, 2026";
+const updated = "December 11, 2026";
 
 export default function PrivacyPage() {
   return (
@@ -41,7 +42,7 @@ export default function PrivacyPage() {
             </li>
             <li>
               <strong>Communications</strong> you send us via the order form, Messenger,
-              email, or phone.
+              email, or phone, including conversations with our Messenger ordering assistant.
             </li>
             <li>
               <strong>Basic usage data</strong> (such as pages viewed) if analytics tools are
@@ -60,8 +61,11 @@ export default function PrivacyPage() {
           <h2>Sharing of Information</h2>
           <p>
             We do not sell your personal information. We only share what is necessary with
-            trusted providers who help us operate — for example, delivery riders and payment
-            or messaging services — and only to fulfill your order.
+            trusted providers who help us operate — for example, delivery riders, payment or
+            messaging services, and Anthropic (the provider of the Claude AI model), which
+            processes your Messenger conversation with our ordering assistant in order to
+            generate replies and help place your order. Anthropic does not use this content to
+            market to you.
           </p>
 
           <h2>Data Retention</h2>
@@ -73,8 +77,9 @@ export default function PrivacyPage() {
           <h2>Your Rights</h2>
           <p>
             You may request access to, correction of, or deletion of your personal
-            information at any time by contacting us. We comply with the Philippine Data
-            Privacy Act of 2012 (RA 10173).
+            information at any time by contacting us — see our{" "}
+            <Link href="/data-deletion">Data Deletion Instructions</Link> for how. We comply with
+            the Philippine Data Privacy Act of 2012 (RA 10173).
           </p>
 
           <h2>Contact Us</h2>

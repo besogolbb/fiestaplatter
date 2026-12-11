@@ -19,3 +19,9 @@ Key facts:
 - [About](https://fiestaplatter.com/about): business background
 - [FAQ](https://fiestaplatter.com/faq): ordering, delivery, payment and serving-size questions
 - [Contact](https://fiestaplatter.com/contact): phone, Messenger, email and business hours
+
+## Optional
+
+- [Privacy Policy](https://fiestaplatter.com/privacy): what personal data we collect, including Messenger ordering-assistant conversations, and who processes it
+- [Terms of Service](https://fiestaplatter.com/terms): ordering, payment, cancellation and delivery terms
+- [Data Deletion](https://fiestaplatter.com/data-deletion): how to request deletion of your personal data

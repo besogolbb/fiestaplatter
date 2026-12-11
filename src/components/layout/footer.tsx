@@ -116,6 +116,9 @@ export function Footer() {
             <Link href="/terms" className="hover:text-white">
               Terms of Service
             </Link>
+            <Link href="/data-deletion" className="hover:text-white">
+              Data Deletion
+            </Link>
             <a href={mailtoLink} className="inline-flex items-center gap-1 hover:text-white">
               <Mail className="h-3.5 w-3.5" /> {contact.email}
             </a>
